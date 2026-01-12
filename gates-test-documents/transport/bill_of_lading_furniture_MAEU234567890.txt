@@ -1,0 +1,235 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                         MAERSK LINE                                        ║
+║                    BILL OF LADING (B/L)                                    ║
+║                                                                            ║
+║              OCEAN BILL OF LADING - NEGOTIABLE                             ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ B/L NUMBER: MAEU234567890                                                  │
+│ BOOKING NUMBER: 234567890                                                  │
+│ EXPORT REFERENCES: EXP-VN-2024-0156                                        │
+└────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+SHIPPER (Complete name and address)
+═══════════════════════════════════════════════════════════════════════════════
+Vietnam Furniture Export Company Limited
+125 Nguyen Hue Boulevard, District 1
+Ho Chi Minh City, 700000
+VIETNAM
+Tel: +84-28-3822-5566
+Tax Code: 0123456789-001
+Contact: Mr. Nguyen Van Minh, Export Manager
+
+═══════════════════════════════════════════════════════════════════════════════
+CONSIGNEE (Complete name and address)
+═══════════════════════════════════════════════════════════════════════════════
+TO ORDER OF:
+Bank of America, N.A.
+Trade Finance Department
+555 California Street
+San Francisco, CA 94104
+UNITED STATES
+
+═══════════════════════════════════════════════════════════════════════════════
+NOTIFY PARTY (Complete name and address)
+═══════════════════════════════════════════════════════════════════════════════
+HomeStyle Furniture Imports LLC
+8800 Merchandise Way, Suite 200
+Seattle, WA 98134
+UNITED STATES
+Tel: +1-206-555-0123
+Contact: Ms. Jennifer Park
+Also Notify: Global Freight Forwarders Inc., +1-206-555-0145
+
+═══════════════════════════════════════════════════════════════════════════════
+VESSEL & VOYAGE INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+Vessel Name:                MAERSK NAVIGATOR
+Voyage Number:             146W
+Flag:                      Denmark
+IMO Number:                9234567
+
+PORT OF LOADING:           Cat Lai Port, Ho Chi Minh City, VIETNAM (VNSGN)
+PORT OF DISCHARGE:         Port of Seattle, Washington, USA (USSEA)
+PLACE OF RECEIPT:          Ho Chi Minh City, Vietnam
+PLACE OF DELIVERY:         Seattle, Washington, USA
+
+On Board Date:             February 10, 2024
+Expected Arrival:          March 18, 2024
+
+═══════════════════════════════════════════════════════════════════════════════
+FREIGHT & CHARGES
+═══════════════════════════════════════════════════════════════════════════════
+Freight Payable At:        Destination (Seattle)
+Number of Original B/Ls:   THREE (3) originals
+Payment Terms:             FREIGHT COLLECT
+Service Type:              CY/CY (Container Yard to Container Yard)
+
+═══════════════════════════════════════════════════════════════════════════════
+CONTAINER & CARGO DETAILS
+═══════════════════════════════════════════════════════════════════════════════
+
+Container No.  | Seal No.  | Size/Type | Marks & Numbers        | No. of Pkgs
+---------------|-----------|-----------|------------------------|-------------
+MAEU7654321    | VN098765  | 40' HC    | HOMESTYLE-USA-001     | 180 Cartons
+MAEU7654322    | VN098766  | 40' HC    | HOMESTYLE-USA-002     | 185 Cartons
+MAEU7654323    | VN098767  | 40' HC    | HOMESTYLE-USA-003     | 182 Cartons
+
+SAID TO CONTAIN / DESCRIPTION OF GOODS:
+═══════════════════════════════════════════════════════════════════════════════
+
+WOODEN FURNITURE, HOUSEHOLD - NOT DANGEROUS CARGO
+
+SHIPMENT CONSISTS OF:
+547 CARTONS CONTAINING VARIOUS WOODEN FURNITURE ITEMS
+AS PER COMMERCIAL INVOICE NO. VNF-2024-0156 DATED FEB 05, 2024
+
+DETAILED BREAKDOWN:
+
+Item 1: DINING TABLE SET
+- Product Code: DT-OAK-6SEATER
+- Description: Oak wood dining table with 6 chairs
+- Dimensions: Table 180x90x75cm, Chair 45x50x95cm
+- Finish: Natural oak veneer with polyurethane coating
+- Quantity: 45 sets (270 pieces total)
+- Packing: KD (Knocked Down), 3 cartons per set
+- HS Code: 9403.60.80
+- Origin: Vietnam
+- Cartons: 135 cartons
+
+Item 2: BEDROOM WARDROBE
+- Product Code: WD-WAL-3DOOR
+- Description: 3-door wardrobe, walnut finish
+- Dimensions: 180x60x200cm
+- Material: MDF with walnut veneer
+- Quantity: 60 units
+- Packing: KD (Knocked Down), 2 cartons per unit
+- HS Code: 9403.50.90
+- Origin: Vietnam
+- Cartons: 120 cartons
+
+Item 3: COFFEE TABLE
+- Product Code: CT-TEAK-RECT
+- Description: Rectangular coffee table, teak wood
+- Dimensions: 120x60x45cm
+- Finish: Natural teak with water-based lacquer
+- Quantity: 85 units
+- Packing: Assembled, 1 carton per unit
+- HS Code: 9403.60.80
+- Origin: Vietnam
+- Cartons: 85 cartons
+
+Item 4: BOOKSHELF UNIT
+- Product Code: BS-PINE-5TIER
+- Description: 5-tier bookshelf, pine wood
+- Dimensions: 80x30x180cm
+- Material: Solid pine wood
+- Quantity: 120 units
+- Packing: KD (Knocked Down), 1 carton per unit
+- HS Code: 9403.60.80
+- Origin: Vietnam
+- Cartons: 120 cartons
+
+Item 5: NIGHTSTAND
+- Product Code: NS-MAHO-2DRW
+- Description: 2-drawer nightstand, mahogany finish
+- Dimensions: 50x40x55cm
+- Material: Rubberwood with mahogany stain
+- Quantity: 87 units
+- Packing: Assembled, 1 carton per unit
+- HS Code: 9403.60.80
+- Origin: Vietnam
+- Cartons: 87 cartons
+
+═══════════════════════════════════════════════════════════════════════════════
+GROSS WEIGHT & MEASUREMENTS
+═══════════════════════════════════════════════════════════════════════════════
+Total Number of Packages:   547 CARTONS
+Gross Weight:               28,450.00 Kilograms (KGS)
+Net Weight:                 26,200.00 Kilograms (KGS)
+Total Volume:               118.5 Cubic Meters (CBM)
+
+═══════════════════════════════════════════════════════════════════════════════
+SPECIAL INSTRUCTIONS
+═══════════════════════════════════════════════════════════════════════════════
+☐ DANGEROUS CARGO
+☑ FUMIGATION CERTIFICATE ATTACHED (Methyl Bromide Free - Heat Treatment)
+☑ PHYTOSANITARY CERTIFICATE ATTACHED
+☑ CERTIFICATE OF ORIGIN (FORM A) ATTACHED
+☐ REFRIGERATED CARGO
+☑ FRAGILE - HANDLE WITH CARE
+☑ KEEP DRY - DO NOT STACK MORE THAN 3 HIGH
+
+Wood Packing Material:      Heat-treated according to ISPM-15 standards
+Fumigation:                  Heat treatment (HT) applied
+Fumigation Date:            February 8, 2024
+Treatment Facility:         Vietnam Wood Treatment Center
+IPPC Mark:                  VN-HCM-001
+
+═══════════════════════════════════════════════════════════════════════════════
+FREIGHT CHARGES (If applicable)
+═══════════════════════════════════════════════════════════════════════════════
+Ocean Freight:              USD 8,500.00 (COLLECT)
+Documentation Fee:          USD 75.00 (COLLECT)
+Container Service Fee:      USD 150.00 (COLLECT)
+Security Fee:               USD 45.00 (COLLECT)
+
+═══════════════════════════════════════════════════════════════════════════════
+CARRIER'S RECEIPT & SHIPMENT TERMS
+═══════════════════════════════════════════════════════════════════════════════
+The Carrier acknowledges receipt of the goods described above in apparent 
+good order and condition unless otherwise noted, to be transported subject 
+to all terms and conditions appearing on the front and reverse of this Bill 
+of Lading and the applicable Tariff(s).
+
+ONE (1) of these original Bills of Lading must be surrendered duly endorsed 
+in exchange for the goods or delivery order.
+
+IN WITNESS WHEREOF, the Carrier has caused Three (3) original Bills of Lading 
+to be issued, one of which being accomplished, the others to stand void.
+
+═══════════════════════════════════════════════════════════════════════════════
+PLACE AND DATE OF ISSUE
+═══════════════════════════════════════════════════════════════════════════════
+Issued at:     Ho Chi Minh City, VIETNAM
+Date:          February 10, 2024
+
+SIGNED FOR THE CARRIER:
+MAERSK LINE
+
+_____________________________
+Authorized Signature
+Mr. Lars Hansen
+Agency Manager
+Maersk Vietnam Limited
+
+[CARRIER'S STAMP]
+
+═══════════════════════════════════════════════════════════════════════════════
+LEGAL CLAUSES & TERMS
+═══════════════════════════════════════════════════════════════════════════════
+This Bill of Lading is issued subject to the terms and conditions stated on 
+the reverse hereof and the applicable Maersk Bill of Lading Terms and 
+Conditions, which are available at www.maersk.com/terms and are incorporated 
+herein by reference.
+
+The contract evidenced by or contained in this Bill of Lading is governed by 
+the law of the country of shipment unless otherwise provided. Disputes shall 
+be determined in accordance with English law before the courts of England.
+
+Received by the Carrier in apparent good order and condition unless otherwise 
+indicated herein, the total number or quantity of Containers or other packages 
+or units indicated in the box entitled "Carrier's Receipt."
+
+═══════════════════════════════════════════════════════════════════════════════
+
+ORIGINAL BILL OF LADING NO. 1 OF 3
+
+MAERSK LINE - A.P. Moller - Maersk Group Company
+www.maersk.com | Customer Service: +45 33 63 33 63
+
+═══════════════════════════════════════════════════════════════════════════════

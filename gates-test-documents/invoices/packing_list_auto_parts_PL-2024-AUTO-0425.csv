@@ -1,0 +1,80 @@
+PACKING_LIST_NO,PL-2024-AUTO-0425
+INVOICE_NO,INV-MX-2024-0425
+DATE,2024-03-20
+EXPORTER,Automotriz Industrial Mexicana S.A. de C.V.
+EXPORTER_ADDRESS,"Av. Industrial 1500, Parque Industrial, Aguascalientes, AGS 20900, Mexico"
+EXPORTER_TAX_ID,AIM850312AB8
+IMPORTER,Detroit Auto Parts Supply Corporation
+IMPORTER_ADDRESS,"45000 Auto Drive, Detroit, MI 48201, USA"
+CONTAINER_NO,CMAU9876543
+SEAL_NO,MX567890
+GROSS_WEIGHT_KG,18500
+NET_WEIGHT_KG,17200
+TOTAL_PACKAGES,425
+
+CARTON_NO,PRODUCT_CODE,DESCRIPTION,HS_CODE,QUANTITY,UOM,UNIT_WEIGHT_KG,TOTAL_WEIGHT_KG,DIMENSIONS_CM,COUNTRY_ORIGIN
+1,BP-DISC-FR-280,Brake Disc - Front 280mm Vented,8708.30.50,50,PCS,4.2,210,50x50x15,Mexico
+2,BP-DISC-FR-280,Brake Disc - Front 280mm Vented,8708.30.50,50,PCS,4.2,210,50x50x15,Mexico
+3,BP-DISC-FR-280,Brake Disc - Front 280mm Vented,8708.30.50,50,PCS,4.2,210,50x50x15,Mexico
+4,BP-PAD-CER-001,Ceramic Brake Pad Set,8708.30.50,100,SETS,1.8,180,40x30x20,Mexico
+5,BP-PAD-CER-001,Ceramic Brake Pad Set,8708.30.50,100,SETS,1.8,180,40x30x20,Mexico
+6,BP-PAD-CER-001,Ceramic Brake Pad Set,8708.30.50,100,SETS,1.8,180,40x30x20,Mexico
+7,BP-PAD-CER-001,Ceramic Brake Pad Set,8708.30.50,100,SETS,1.8,180,40x30x20,Mexico
+8,SF-COIL-FR-HD,Suspension Coil Spring - Front Heavy Duty,8708.80.50,80,PCS,5.5,440,60x30x30,Mexico
+9,SF-COIL-FR-HD,Suspension Coil Spring - Front Heavy Duty,8708.80.50,80,PCS,5.5,440,60x30x30,Mexico
+10,SF-SHOCK-FR-GAS,Gas Shock Absorber - Front,8708.80.50,120,PCS,3.8,456,70x15x15,Mexico
+11,SF-SHOCK-FR-GAS,Gas Shock Absorber - Front,8708.80.50,120,PCS,3.8,456,70x15x15,Mexico
+12,SF-SHOCK-FR-GAS,Gas Shock Absorber - Front,8708.80.50,120,PCS,3.8,456,70x15x15,Mexico
+13,SF-STRUT-FR-COMP,Front Strut Assembly Complete,8708.80.50,60,PCS,8.2,492,80x25x25,Mexico
+14,SF-STRUT-FR-COMP,Front Strut Assembly Complete,8708.80.50,60,PCS,8.2,492,80x25x25,Mexico
+15,SF-ARM-LWR-L,Lower Control Arm - Left Side,8708.80.50,100,PCS,4.5,450,65x35x20,Mexico
+16,SF-ARM-LWR-L,Lower Control Arm - Left Side,8708.80.50,100,PCS,4.5,450,65x35x20,Mexico
+17,SF-ARM-LWR-R,Lower Control Arm - Right Side,8708.80.50,100,PCS,4.5,450,65x35x20,Mexico
+18,SF-ARM-LWR-R,Lower Control Arm - Right Side,8708.80.50,100,PCS,4.5,450,65x35x20,Mexico
+19,SF-BUSHING-KIT,Suspension Bushing Kit (Complete),8708.80.50,150,KITS,2.1,315,40x30x15,Mexico
+20,SF-BUSHING-KIT,Suspension Bushing Kit (Complete),8708.80.50,150,KITS,2.1,315,40x30x15,Mexico
+21,SF-BUSHING-KIT,Suspension Bushing Kit (Complete),8708.80.50,150,KITS,2.1,315,40x30x15,Mexico
+22,SF-SWAY-BAR-FR,Front Sway Bar (Stabilizer Bar),8708.80.50,50,PCS,6.8,340,120x15x15,Mexico
+23,SF-SWAY-BAR-RR,Rear Sway Bar (Stabilizer Bar),8708.80.50,50,PCS,6.2,310,110x15x15,Mexico
+24,ST-RACK-PWR,Power Steering Rack Complete,8708.94.50,40,PCS,12.5,500,85x35x30,Mexico
+25,ST-RACK-PWR,Power Steering Rack Complete,8708.94.50,40,PCS,12.5,500,85x35x30,Mexico
+26,ST-PUMP-PWR-HYD,Hydraulic Power Steering Pump,8708.94.50,80,PCS,5.8,464,40x25x25,Mexico
+27,ST-PUMP-PWR-HYD,Hydraulic Power Steering Pump,8708.94.50,80,PCS,5.8,464,40x25x25,Mexico
+28,ST-HOSE-HP-KIT,High Pressure Steering Hose Kit,8708.94.50,100,KITS,1.5,150,50x30x20,Mexico
+29,ST-HOSE-HP-KIT,High Pressure Steering Hose Kit,8708.94.50,100,KITS,1.5,150,50x30x20,Mexico
+30,ST-TIE-ROD-END,Tie Rod End Assembly,8708.94.50,200,PCS,0.9,180,35x20x15,Mexico
+31,ST-TIE-ROD-END,Tie Rod End Assembly,8708.94.50,200,PCS,0.9,180,35x20x15,Mexico
+32,ST-TIE-ROD-END,Tie Rod End Assembly,8708.94.50,200,PCS,0.9,180,35x20x15,Mexico
+33,CV-AXLE-FR-L,CV Axle Assembly - Front Left,8708.50.50,50,PCS,8.5,425,95x25x25,Mexico
+34,CV-AXLE-FR-L,CV Axle Assembly - Front Left,8708.50.50,50,PCS,8.5,425,95x25x25,Mexico
+35,CV-AXLE-FR-R,CV Axle Assembly - Front Right,8708.50.50,50,PCS,8.5,425,95x25x25,Mexico
+36,CV-AXLE-FR-R,CV Axle Assembly - Front Right,8708.50.50,50,PCS,8.5,425,95x25x25,Mexico
+37,CV-BOOT-KIT,CV Joint Boot Repair Kit,8708.50.50,150,KITS,0.8,120,30x20x15,Mexico
+38,CV-BOOT-KIT,CV Joint Boot Repair Kit,8708.50.50,150,KITS,0.8,120,30x20x15,Mexico
+39,CV-BOOT-KIT,CV Joint Boot Repair Kit,8708.50.50,150,KITS,0.8,120,30x20x15,Mexico
+40,HB-BEARING-FR,Front Wheel Hub Bearing Assembly,8708.50.50,100,PCS,3.2,320,35x35x25,Mexico
+41,HB-BEARING-FR,Front Wheel Hub Bearing Assembly,8708.50.50,100,PCS,3.2,320,35x35x25,Mexico
+42,HB-BEARING-RR,Rear Wheel Hub Bearing Assembly,8708.50.50,100,PCS,2.9,290,35x35x20,Mexico
+43,HB-BEARING-RR,Rear Wheel Hub Bearing Assembly,8708.50.50,100,PCS,2.9,290,35x35x20,Mexico
+44,EX-MANIFOLD-V6,Exhaust Manifold - V6 Engine,8708.92.50,30,PCS,15.2,456,70x40x35,Mexico
+45,EX-MANIFOLD-V6,Exhaust Manifold - V6 Engine,8708.92.50,30,PCS,15.2,456,70x40x35,Mexico
+46,EX-CATALYTIC-CONV,Catalytic Converter (Universal),8708.92.50,40,PCS,8.7,348,65x30x25,Mexico
+47,EX-CATALYTIC-CONV,Catalytic Converter (Universal),8708.92.50,40,PCS,8.7,348,65x30x25,Mexico
+48,EX-MUFFLER-DUAL,Dual Outlet Muffler,8708.92.50,50,PCS,9.4,470,75x35x30,Mexico
+49,EX-MUFFLER-DUAL,Dual Outlet Muffler,8708.92.50,50,PCS,9.4,470,75x35x30,Mexico
+50,EX-HANGER-KIT,Exhaust Hanger Kit (Set of 4),8708.92.50,100,KITS,0.6,60,25x20x10,Mexico
+
+SPECIAL_INSTRUCTIONS
+"All products manufactured according to OEM specifications"
+"Quality inspection certificate attached for each batch"
+"Products comply with FMVSS standards"
+"USMCA Certificate of Origin applicable"
+"Handle with care - automotive parts"
+"Store in dry conditions"
+
+CERTIFICATIONS
+USMCA_CERTIFICATE,Yes
+ISO_9001_2015,Yes
+IATF_16949,Yes
+QUALITY_INSPECTION,Completed
+MATERIAL_COMPLIANCE,RoHS and REACH compliant

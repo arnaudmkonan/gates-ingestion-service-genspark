@@ -1,0 +1,112 @@
+version: '3.8'
+
+services:
+  # PostgreSQL with pgvector
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: gates_ingestion
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis for queue
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6380:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  # Database initialization (runs migrations)
+  db-init:
+    build:
+      context: ../backend
+      dockerfile: ../infra/Dockerfile.backend
+    env_file:
+      - ./.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@db:5432/gates_ingestion
+    depends_on:
+      db:
+        condition: service_healthy
+    command: python -m scripts.run_migrations
+    restart: "no"  # Only run once
+
+  # Backend API
+  backend:
+    build:
+      context: ../backend
+      dockerfile: ../infra/Dockerfile.backend
+    env_file:
+      - ./.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@db:5432/gates_ingestion
+      REDIS_URL: redis://redis:6379/0
+    ports:
+      - "8001:8000"
+    volumes:
+      - ../backend:/app
+      - storage_data:/tmp/gates_storage
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      db-init:
+        condition: service_completed_successfully
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  # Worker for background processing
+  worker:
+    build:
+      context: ../backend
+      dockerfile: ../infra/Dockerfile.backend
+    env_file:
+      - ./.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@db:5432/gates_ingestion
+      REDIS_URL: redis://redis:6379/0
+    volumes:
+      - ../backend:/app
+      - storage_data:/tmp/gates_storage
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      db-init:
+        condition: service_completed_successfully
+    command: python -m app.core.worker
+
+  # Frontend (Next.js)
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: ../infra/Dockerfile.frontend
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8001
+    ports:
+      - "3001:3000"
+    volumes:
+      - ../frontend:/app
+      - /app/node_modules
+      - /app/.next
+    depends_on:
+      - backend
+    command: npm run dev
+
+volumes:
+  postgres_data:
+  storage_data:

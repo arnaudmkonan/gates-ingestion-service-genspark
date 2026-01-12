@@ -1,0 +1,278 @@
+═══════════════════════════════════════════════════════════════════════════════
+                         CERTIFICATE OF ORIGIN
+                       (GENERALIZED SYSTEM OF PREFERENCES)
+                                FORM A
+═══════════════════════════════════════════════════════════════════════════════
+
+                            ISSUED IN BANGLADESH
+
+Certificate No:     BD/2024/COO/015678
+Issue Date:        April 5, 2024
+Expiry Date:       October 5, 2024 (6 months from issue)
+
+───────────────────────────────────────────────────────────────────────────────
+Reference No: EXP-BD-TEXTILE-2024-0405
+───────────────────────────────────────────────────────────────────────────────
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║  1. GOODS CONSIGNED FROM (Exporter's business name, address, country)    ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+    Bengal Textiles & Garments Ltd.
+    Plot 45-50, BSCIC Industrial Estate
+    Chittagong Export Processing Zone (CEPZ)
+    Chittagong-4223
+    BANGLADESH
+    
+    Business Registration: C-123456
+    VAT Registration: 789456123001
+    Tel: +880-31-250-8900
+    Email: exports@bengaltextiles.com.bd
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║  2. GOODS CONSIGNED TO (Consignee's name, address, country)              ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+    Fashion Forward Retail Corporation
+    9500 Merchandise Way
+    Houston, TX 77002
+    UNITED STATES OF AMERICA
+    
+    Import License: IMP-TX-456789
+    Tel: +1-713-555-0156
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║  3. MEANS OF TRANSPORT AND ROUTE (as far as known)                       ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+    Departure Date:          April 8, 2024
+    Vessel:                  MAERSK DHAKA
+    Port of Loading:         Chittagong Port, Bangladesh (BDCGP)
+    Port of Discharge:       Port of Houston, Texas, USA (USHOU)
+    Container No:            MSCU7891234, MSCU7891235, MSCU7891236
+    
+    Estimated Transit Time:  28 days
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║  4. FOR OFFICIAL USE                                                      ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+    [Space for customs endorsements]
+    
+    Preferential Treatment Given Under:
+    ☑ Generalized System of Preferences (GSP)
+    ☐ Other (specify): _______________________
+
+═══════════════════════════════════════════════════════════════════════════════
+5. ITEM NUMBER; MARKS AND NUMBERS; NUMBER AND KIND OF PACKAGES; DESCRIPTION
+   OF GOODS (including quantity where appropriate and HS heading number)
+═══════════════════════════════════════════════════════════════════════════════
+
+INVOICE NO: BTG-2024-0405
+COMMERCIAL INVOICE VALUE: USD 285,600.00
+TOTAL PACKAGES: 1,240 CARTONS
+CONTAINER: 3 x 40' HC CONTAINERS
+
+MARKS: FASHION FORWARD - USA
+       MADE IN BANGLADESH
+       CONTAINER NO: MSCU7891234/235/236
+       FRAGILE - HANDLE WITH CARE
+
+───────────────────────────────────────────────────────────────────────────────
+ITEM 1
+───────────────────────────────────────────────────────────────────────────────
+HS CODE:        6109.10.00
+DESCRIPTION:    Men's Cotton T-Shirts, knitted
+                Short sleeves, crew neck, various sizes (S, M, L, XL, XXL)
+                100% Cotton (Combed Cotton 180 GSM)
+                Colors: White, Black, Navy Blue, Gray
+QUANTITY:       12,000 pieces (400 cartons x 30 pieces/carton)
+ORIGIN:         100% Bangladesh origin
+                Cotton sourced from: Pakistan (imported raw material)
+                Yarn spinning: Bangladesh
+                Knitting: Bangladesh
+                Dyeing & Finishing: Bangladesh
+                Cutting & Sewing: Bangladesh
+
+FOB VALUE:      USD 4.80 per piece
+TOTAL VALUE:    USD 57,600.00
+
+ORIGIN CRITERIA: Products wholly obtained or produced in Bangladesh
+                  GSP Rule: Main manufacturing process completed in Bangladesh
+                  Local Value Addition: 65%
+
+───────────────────────────────────────────────────────────────────────────────
+ITEM 2
+───────────────────────────────────────────────────────────────────────────────
+HS CODE:        6203.42.40
+DESCRIPTION:    Men's Cotton Trousers (Pants), woven
+                Regular fit, 5-pocket style, various sizes (30-40 waist)
+                100% Cotton twill fabric (240 GSM)
+                Colors: Khaki, Navy, Black, Olive Green
+QUANTITY:       8,000 pieces (320 cartons x 25 pieces/carton)
+ORIGIN:         100% Bangladesh origin
+                Fabric weaving: Bangladesh
+                Dyeing: Bangladesh
+                Cutting & Sewing: Bangladesh
+                Finishing & Packaging: Bangladesh
+
+FOB VALUE:      USD 9.50 per piece
+TOTAL VALUE:    USD 76,000.00
+
+ORIGIN CRITERIA: Products wholly obtained or produced in Bangladesh
+                  Local Value Addition: 72%
+
+───────────────────────────────────────────────────────────────────────────────
+ITEM 3
+───────────────────────────────────────────────────────────────────────────────
+HS CODE:        6110.20.20
+DESCRIPTION:    Men's Cotton Pullover Sweaters, knitted
+                Long sleeves, V-neck style, various sizes (S-XXL)
+                100% Cotton (Fine gauge knit, 220 GSM)
+                Colors: Charcoal, Navy, Burgundy, Forest Green
+QUANTITY:       5,000 pieces (250 cartons x 20 pieces/carton)
+ORIGIN:         100% Bangladesh origin
+                Yarn spinning: Bangladesh
+                Knitting: Bangladesh
+                Linking & Assembly: Bangladesh
+                Washing & Finishing: Bangladesh
+
+FOB VALUE:      USD 14.20 per piece
+TOTAL VALUE:    USD 71,000.00
+
+ORIGIN CRITERIA: Products wholly obtained or produced in Bangladesh
+                  Local Value Addition: 68%
+
+───────────────────────────────────────────────────────────────────────────────
+ITEM 4
+───────────────────────────────────────────────────────────────────────────────
+HS CODE:        6205.20.20
+DESCRIPTION:    Men's Cotton Dress Shirts, woven
+                Long sleeves, button-down collar, various sizes (14.5-17.5)
+                100% Cotton poplin fabric (120s count)
+                Colors: White, Light Blue, Pink, Lavender
+QUANTITY:       6,000 pieces (270 cartons x 22 pieces/carton)
+ORIGIN:         100% Bangladesh origin
+                Fabric weaving: Bangladesh
+                Dyeing & Finishing: Bangladesh
+                Cutting & Sewing: Bangladesh
+                Button attachment & Packaging: Bangladesh
+
+FOB VALUE:      USD 13.50 per piece
+TOTAL VALUE:    USD 81,000.00
+
+ORIGIN CRITERIA: Products wholly obtained or produced in Bangladesh
+                  Local Value Addition: 70%
+
+═══════════════════════════════════════════════════════════════════════════════
+6. ORIGIN CRITERION (see Notes overleaf)
+═══════════════════════════════════════════════════════════════════════════════
+
+☑ P  - Products wholly obtained or produced in Bangladesh
+☑ W  - Products obtained in Bangladesh incorporating materials from other
+       countries, but meeting the required change in tariff classification
+       
+GSP Origin Requirements Met:
+- Goods are consigned directly from Bangladesh to United States
+- Substantial transformation occurred in Bangladesh
+- Minimum 35% value addition in Bangladesh achieved (All items exceed 65%)
+- Manufacturing process qualifies under GSP rules
+
+═══════════════════════════════════════════════════════════════════════════════
+7. GROSS WEIGHT (kg) OR OTHER QUANTITY AND VALUE
+═══════════════════════════════════════════════════════════════════════════════
+
+ITEM 1:  Gross Weight: 4,800 kg    |  FOB Value: USD 57,600.00
+ITEM 2:  Gross Weight: 6,400 kg    |  FOB Value: USD 76,000.00
+ITEM 3:  Gross Weight: 3,500 kg    |  FOB Value: USD 71,000.00
+ITEM 4:  Gross Weight: 3,600 kg    |  FOB Value: USD 81,000.00
+─────────────────────────────────────────────────────────────────────
+TOTAL:   Gross Weight: 18,300 kg   |  TOTAL FOB VALUE: USD 285,600.00
+
+═══════════════════════════════════════════════════════════════════════════════
+8. NUMBER AND DATE OF INVOICES
+═══════════════════════════════════════════════════════════════════════════════
+
+    Invoice Number:     BTG-2024-0405
+    Invoice Date:       April 5, 2024
+    Purchase Order:     FFR-PO-2024-089
+
+═══════════════════════════════════════════════════════════════════════════════
+9. DECLARATION BY THE EXPORTER
+═══════════════════════════════════════════════════════════════════════════════
+
+The undersigned hereby declares that the above details and statements are 
+correct; that all the goods were produced in:
+
+    BANGLADESH (Country)
+
+and that they comply with the origin requirements specified for those goods 
+in the Generalized System of Preferences for goods exported to:
+
+    UNITED STATES OF AMERICA (Importing Country)
+
+The goods meet the GSP origin criteria as indicated in Box 6 above. All 
+manufacturing processes contributing to the origin determination were 
+completed in Bangladesh.
+
+Place and Date:     Chittagong, Bangladesh
+                    April 5, 2024
+
+Signature:          [Signed]
+Name:               Mr. Abdul Rahman
+Designation:        Export Manager
+Company:            Bengal Textiles & Garments Ltd.
+
+[COMPANY SEAL]
+
+═══════════════════════════════════════════════════════════════════════════════
+10. CERTIFICATION BY COMPETENT AUTHORITY
+═══════════════════════════════════════════════════════════════════════════════
+
+It is hereby certified, on the basis of control carried out, that the 
+declaration by the exporter is correct.
+
+ISSUED BY:
+Bangladesh Export Promotion Bureau (EPB)
+Chamber of Commerce & Industry Building
+122-124 Motijheel C/A
+Dhaka-1000, BANGLADESH
+
+Authorized Officer:     Ms. Farhana Begum
+Designation:           Senior Certification Officer
+Officer ID:            EPB-BD-45678
+
+Date of Certification: April 5, 2024
+
+Signature:             [Official Signature]
+
+[OFFICIAL SEAL OF BANGLADESH EXPORT PROMOTION BUREAU]
+
+Certificate Authentication Code: BD-EPB-2024-015678-AUTH
+
+═══════════════════════════════════════════════════════════════════════════════
+                           ADDITIONAL NOTES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. This certificate is issued under the Generalized System of Preferences 
+   (GSP) and is valid for presentation to U.S. Customs authorities.
+
+2. Preferential tariff treatment is subject to the importing country's 
+   verification and acceptance of origin criteria.
+
+3. This certificate is valid for six (6) months from the date of issue.
+
+4. All goods listed are eligible for duty-free entry under U.S. GSP program
+   (subject to annual country/product eligibility).
+
+5. Certificate issued in accordance with Rule 3A of Bangladesh Rules of 
+   Origin, 2006.
+
+═══════════════════════════════════════════════════════════════════════════════
+                    END OF CERTIFICATE OF ORIGIN - FORM A
+═══════════════════════════════════════════════════════════════════════════════
+
+For verification or inquiries:
+Email: certification@epb.gov.bd
+Phone: +880-2-9563840-2
+Website: www.epb.gov.bd

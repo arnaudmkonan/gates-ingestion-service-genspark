@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "gates-ingest-cli"
+version = "0.1.0"
+description = "G.A.T.E.S. Ingestion CLI"
+authors = ["G.A.T.E.S. Team"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+click = "^8.1.7"
+httpx = "^0.26.0"
+tomli = "^2.0.1"
+
+[tool.poetry.scripts]
+gates-ingest = "gates_ingest_cli.main:cli"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

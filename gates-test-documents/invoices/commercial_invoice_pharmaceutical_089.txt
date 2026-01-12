@@ -1,0 +1,167 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         COMMERCIAL INVOICE                                    ║
+║                     PHARMACEUTICAL PRODUCTS                                   ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+INVOICE NO:         PHARMA-IN-2024-0089
+INVOICE DATE:       February 3, 2024
+ORDER REFERENCE:    PO/USA/2024/012
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXPORTER (Seller)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BioPharm Industries Private Limited
+Plot No. 45-48, GIDC Ankleshwar
+Bharuch District, Gujarat 393002
+INDIA
+GST: 24AAACB1234F1Z5
+IEC Code: 0515012345
+Drug License No: GJ/25/20/2020-DL
+Contact: Dr. Rajesh Kumar (Quality Assurance Director)
+Email: exports@biopharmindia.com
+Tel: +91-2646-123456
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IMPORTER (Buyer)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MedSupply Wholesale Corporation
+2500 Pharmaceutical Drive
+Newark, NJ 07102
+UNITED STATES
+Federal Tax ID: 22-9876543
+DEA Registration: RM1234567
+FDA Registration: 3012345678
+Contact: Sarah Thompson (Import Compliance Manager)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TRANSPORTATION DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Incoterms:              CIF New York (Cost, Insurance & Freight)
+Port of Loading:        Mundra Port (INMUN1), Gujarat, India
+Port of Discharge:      Port of New York/New Jersey (USNYC)
+Place of Delivery:      Newark, NJ
+Shipping Line:          Maersk Line
+Vessel:                 MAERSK BOSTON
+Voyage No:             145W
+Container:             MSKU4567890 (20' Reefer - Temperature Controlled)
+Container Type:        20' Refrigerated Container (15-25°C maintained)
+Temperature Range:     15-25°C (59-77°F)
+Seal Number:           ML890234
+Expected Departure:    February 8, 2024
+Expected Arrival:      March 5, 2024
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PRODUCT DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Line | Product Code    | Description & Specifications              | HS Code    | Quantity    | UOM  | Unit Price | Amount (USD)
+-----|-----------------|-------------------------------------------|------------|-------------|------|------------|-------------
+ 1   | API-MET-500    | Metformin Hydrochloride API              | 2942.00.00 | 5,000       | KG   | $18.50     | $92,500.00
+     |                 | Active Pharmaceutical Ingredient          |            |             |      |            |
+     |                 | Purity: 99.8% min (USP Grade)            |            |             |      |            |
+     |                 | Batch No: MET-2024-001                   |            |             |      |            |
+     |                 | Mfg Date: Jan 2024, Exp: Jan 2027        |            |             |      |            |
+     |                 | Storage: Cool, dry place (15-25°C)       |            |             |      |            |
+     |                 | CAS No: 1115-70-4                        |            |             |      |            |
+-----|-----------------|-------------------------------------------|------------|-------------|------|------------|-------------
+ 2   | API-ATO-40     | Atorvastatin Calcium API                 | 2942.00.00 | 1,000       | KG   | $165.00    | $165,000.00
+     |                 | Active Pharmaceutical Ingredient          |            |             |      |            |
+     |                 | Purity: 99.5% min (USP Grade)            |            |             |      |            |
+     |                 | Batch No: ATO-2024-003                   |            |             |      |            |
+     |                 | Mfg Date: Jan 2024, Exp: Jan 2027        |            |             |      |            |
+     |                 | CAS No: 134523-03-8                      |            |             |      |            |
+-----|-----------------|-------------------------------------------|------------|-------------|------|------------|-------------
+ 3   | API-LOS-50     | Losartan Potassium API                   | 2933.59.00 | 800         | KG   | $89.75     | $71,800.00
+     |                 | Active Pharmaceutical Ingredient          |            |             |      |            |
+     |                 | Purity: 99.7% min (USP Grade)            |            |             |      |            |
+     |                 | Batch No: LOS-2024-002                   |            |             |      |            |
+     |                 | Mfg Date: Jan 2024, Exp: Jan 2027        |            |             |      |            |
+     |                 | CAS No: 124750-99-8                      |            |             |      |            |
+-----|-----------------|-------------------------------------------|------------|-------------|------|------------|-------------
+ 4   | API-AMX-250    | Amoxicillin Trihydrate API               | 2941.10.00 | 3,000       | KG   | $22.40     | $67,200.00
+     |                 | Active Pharmaceutical Ingredient          |            |             |      |            |
+     |                 | Purity: 99.2% min (USP Grade)            |            |             |      |            |
+     |                 | Batch No: AMX-2024-005                   |            |             |      |            |
+     |                 | Mfg Date: Jan 2024, Exp: Jan 2027        |            |             |      |            |
+     |                 | CAS No: 61336-70-7                       |            |             |      |            |
+-----|-----------------|-------------------------------------------|------------|-------------|------|------------|-------------
+ 5   | EXC-MCC-PH102  | Microcrystalline Cellulose               | 3912.20.00 | 2,500       | KG   | $3.85      | $9,625.00
+     |                 | Pharmaceutical Excipient                  |            |             |      |            |
+     |                 | Type: Avicel PH-102                      |            |             |      |            |
+     |                 | Batch No: MCC-2024-008                   |            |             |      |            |
+     |                 | DMF No: 19552                            |            |             |      |            |
+-----|-----------------|-------------------------------------------|------------|-------------|------|------------|-------------
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PACKING DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Total Packages:         245 fiber drums
+Gross Weight:           12,850 kg
+Net Weight:             12,300 kg
+Volume:                 28 CBM
+Packaging Material:     UN-approved pharmaceutical grade fiber drums
+                        with inner polyethylene liners
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FINANCIAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Subtotal (FOB Value):                              USD $406,125.00
+Freight Charges:                                   USD $8,500.00
+Marine Insurance (110% of CIF):                    USD $4,565.69
+Total CIF Value:                                   USD $419,190.69
+
+Invoice Currency:       US Dollars (USD)
+Amount in Words:        FOUR HUNDRED NINETEEN THOUSAND ONE HUNDRED NINETY 
+                        US DOLLARS AND SIXTY-NINE CENTS ONLY
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PAYMENT TERMS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Payment Method:         Telegraphic Transfer (T/T)
+Terms:                  30% advance, 70% against copy of shipping documents
+Bank Details:           ICICI Bank Limited, Ankleshwar Branch
+                        SWIFT: ICICINBBCTS
+                        Account No: 012345678901
+                        IFSC: ICIC0001234
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+REGULATORY COMPLIANCE & CERTIFICATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+☑ Certificate of Analysis (CoA) - Attached for each batch
+☑ Certificate of Pharmaceutical Product (CoPP) - Issued by CDSCO India
+☑ WHO GMP Certificate No: IN/MH/24/2023 (Valid until Dec 2025)
+☑ US FDA Drug Master File (DMF) registered
+☑ EU Written Confirmation available
+☑ Material Safety Data Sheet (MSDS) - Attached
+☑ Packing List - Attached
+☑ Country of Origin: INDIA
+☑ Free Sale Certificate issued by Drug Controller, Gujarat
+
+Special Notes:
+- All products manufactured under cGMP conditions
+- Products require FDA approval before commercial distribution in USA
+- Temperature-controlled storage and transportation required
+- Handle according to pharmaceutical storage guidelines
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DECLARATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+We hereby certify that this invoice is true and correct and that the goods 
+described herein are of Indian origin and comply with all applicable quality 
+standards and regulatory requirements.
+
+Authorized Signatory:
+_________________________
+Dr. Rajesh Kumar
+Quality Assurance Director
+BioPharm Industries Pvt. Ltd.
+
+Date: February 3, 2024
+Place: Ankleshwar, Gujarat, India
+
+[Company Seal]
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║              For questions: exports@biopharmindia.com                         ║
+║                      +91-2646-123456                                          ║
+╚═══════════════════════════════════════════════════════════════════════════════╝

@@ -1,0 +1,265 @@
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                                                                              │
+│  ████████╗ ██╗  ██╗     █████╗ ██╗██████╗      ██████╗ █████╗ ██████╗  ██████╗ ██████╗ │
+│  ╚══██╔══╝ ██║  ██║    ██╔══██╗██║██╔══██╗    ██╔════╝██╔══██╗██╔══██╗██╔════╝██╔═══██╗│
+│     ██║    ███████║    ███████║██║██████╔╝    ██║     ███████║██████╔╝██║  ███╗██║   ██║│
+│     ██║    ██╔══██║    ██╔══██║██║██╔══██╗    ██║     ██╔══██║██╔══██╗██║   ██║██║   ██║│
+│     ██║    ██║  ██║    ██║  ██║██║██║  ██║    ╚██████╗██║  ██║██║  ██║╚██████╔╝╚██████╔╝│
+│     ╚═╝    ╚═╝  ╚═╝    ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝     ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝  ╚═════╝ │
+│                                                                              │
+│                         MASTER AIR WAYBILL (MAWB)                           │
+│                           NOT NEGOTIABLE                                    │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+MASTER AIR WAYBILL NO:  160-12345678
+ISSUED BY:              Thai Cargo International Public Company Limited
+IATA CODE:              TG / 217
+DATE ISSUED:            March 12, 2024
+
+═══════════════════════════════════════════════════════════════════════════════
+SHIPPER'S NAME AND ADDRESS                    SHIPPER'S ACCOUNT NUMBER
+═══════════════════════════════════════════════════════════════════════════════
+Bangkok Fresh Produce Exporters Co., Ltd.    TH-EXPORT-789456
+888 Ladkrabang Industrial Estate
+Ladkrabang, Bangkok 10520
+THAILAND
+Tel: +66-2-326-5500
+Contact: Mr. Somchai Pattana
+Email: exports@bangkokfresh.co.th
+
+═══════════════════════════════════════════════════════════════════════════════
+CONSIGNEE'S NAME AND ADDRESS                  CONSIGNEE'S ACCOUNT NUMBER
+═══════════════════════════════════════════════════════════════════════════════
+Asian Specialty Foods Distributors Inc.       US-IMP-456123
+15000 Import Plaza, Building C
+Los Angeles, CA 90045
+UNITED STATES
+Tel: +1-310-555-0198
+Contact: Ms. Linda Chen
+Email: receiving@asianfoods-usa.com
+
+═══════════════════════════════════════════════════════════════════════════════
+ISSUING CARRIER'S AGENT NAME AND CITY
+═══════════════════════════════════════════════════════════════════════════════
+Thai Airways Cargo Services
+Suvarnabhumi Airport, Bangkok, Thailand
+
+AGENT'S IATA CODE: 21712345     ACCOUNT NO: TG-BKK-2024-089
+
+═══════════════════════════════════════════════════════════════════════════════
+AIRPORT OF DEPARTURE (Addr. of First Carrier) | REFERENCE NUMBER
+═══════════════════════════════════════════════════════════════════════════════
+BKK - Suvarnabhumi International Airport       | REF: TG-FRESH-2024-0312
+Bangkok, THAILAND                               | BOOKING: 2024031200045
+
+═══════════════════════════════════════════════════════════════════════════════
+ROUTING AND FLIGHT DETAILS
+═══════════════════════════════════════════════════════════════════════════════
+
+TO:  1st Carrier  | BY | TO:  2nd Carrier  | BY | TO:  3rd Carrier | BY
+------------------|----|-------------------|----|------------------|----
+LAX Los Angeles   | TG | [                ]|    | [               ]|
+USA               | 794|                   |    |                  |
+
+REQUESTED FLIGHT: TG794 / 13MAR24
+CURRENCY: USD
+
+═══════════════════════════════════════════════════════════════════════════════
+ACCOUNTING INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+Declared Value for Carriage:    NVD (No Value Declared)
+Declared Value for Customs:     USD 48,750.00
+
+Amount of Insurance:             NOT ARRANGED BY CARRIER
+                                 (Consignee to arrange)
+
+═══════════════════════════════════════════════════════════════════════════════
+HANDLING INFORMATION
+═══════════════════════════════════════════════════════════════════════════════
+*** PERISHABLE CARGO - TEMPERATURE CONTROLLED ***
+*** COOL STORAGE REQUIRED: 2-8°C (36-46°F) ***
+*** RUSH - DELIVER IMMEDIATELY UPON ARRIVAL ***
+*** FDA PRIOR NOTICE SUBMITTED - PN# 2024-US-0312-0089 ***
+*** PRIORITY HANDLING REQUESTED ***
+*** DO NOT STACK - FRAGILE CONTENTS ***
+
+SPECIAL SERVICE REQUEST (SSR):
+- Temperature Controlled (COOL) Service Applied
+- Active Temperature Control throughout journey
+- FDA compliant handling procedures
+- Priority unloading and customs clearance
+- Immediate notification upon arrival
+
+═══════════════════════════════════════════════════════════════════════════════
+SHIPMENT DETAILS - NATURE AND QUANTITY OF GOODS
+═══════════════════════════════════════════════════════════════════════════════
+
+PERISHABLE GOODS - FRESH TROPICAL FRUITS AND VEGETABLES
+UNDER COOL STORAGE (2-8°C)
+
+COMMERCIAL INVOICE NO: BKK-FRESH-2024-0312
+PACKING LIST NO: PL-2024-0312
+CERTIFICATE OF ORIGIN: FORM E (THAILAND)
+PHYTOSANITARY CERTIFICATE NO: TH-PHYTO-2024-456789
+FDA PRIOR NOTICE NUMBER: 2024-US-0312-0089
+
+DETAILED CARGO MANIFEST:
+
+PKG 1-25:
+FRESH MANGOES (MANGIFERA INDICA)
+Variety: Nam Dok Mai
+Grade: Premium Export Quality, Class A
+Quantity: 500 kg (25 cartons × 20 kg/carton)
+HS Code: 0804.50.20
+Origin: Chachoengsao Province, Thailand
+Harvest Date: March 10, 2024
+Temperature Requirement: 12-13°C
+Carton Marking: MANGO-TH-001 to MANGO-TH-025
+
+PKG 26-45:
+FRESH DURIANS (DURIO ZIBETHINUS)
+Variety: Monthong
+Grade: Export Quality, individually wrapped
+Quantity: 300 kg (20 cartons × 15 kg/carton)
+HS Code: 0810.60.00
+Origin: Chanthaburi Province, Thailand
+Harvest Date: March 11, 2024
+Temperature Requirement: 12-15°C
+Carton Marking: DURIAN-TH-026 to DURIAN-TH-045
+
+PKG 46-70:
+FRESH LONGANS (DIMOCARPUS LONGAN)
+Variety: E-Daw
+Grade: Premium, on-branch
+Quantity: 375 kg (25 cartons × 15 kg/carton)
+HS Code: 0810.40.00
+Origin: Lamphun Province, Thailand
+Harvest Date: March 10, 2024
+Temperature Requirement: 1-2°C
+Carton Marking: LONGAN-TH-046 to LONGAN-TH-070
+
+PKG 71-95:
+YOUNG COCONUTS (COCOS NUCIFERA)
+Type: Thai Nam Hom
+Processing: Trimmed and cleaned
+Quantity: 750 kg (25 cartons × 30 kg/carton)
+HS Code: 0801.11.00
+Origin: Ratchaburi Province, Thailand
+Harvest Date: March 09, 2024
+Temperature Requirement: 5-7°C
+Carton Marking: COCONUT-TH-071 to COCONUT-TH-095
+
+PKG 96-110:
+FRESH RAMBUTAN (NEPHELIUM LAPPACEUM)
+Variety: Rongrien
+Grade: Premium Export Quality
+Quantity: 225 kg (15 cartons × 15 kg/carton)
+HS Code: 0810.60.00
+Origin: Surat Thani Province, Thailand
+Harvest Date: March 11, 2024
+Temperature Requirement: 10-12°C
+Carton Marking: RAMBUTAN-TH-096 to RAMBUTAN-TH-110
+
+PKG 111-120:
+FRESH THAI BASIL & LEMONGRASS (MIXED)
+Type: Holy Basil, Sweet Basil, Lemongrass
+Processing: Washed and bunched
+Quantity: 100 kg (10 cartons × 10 kg/carton)
+HS Code: 1211.90.86
+Origin: Nakhon Pathom Province, Thailand
+Harvest Date: March 11, 2024
+Temperature Requirement: 4-6°C
+Carton Marking: HERBS-TH-111 to HERBS-TH-120
+
+═══════════════════════════════════════════════════════════════════════════════
+WEIGHT AND DIMENSIONS
+═══════════════════════════════════════════════════════════════════════════════
+
+No. of    | Gross Weight | Kg | Rate  | Item No. | Chargeable | Total      |
+Pieces    |              | Lb | Class |          | Weight     |            |
+----------|--------------|-------|-------|----------|------------|------------|
+  120     |   2,250 kg   | 4,960 |  Q    |    1     |  2,250 kg  | As Arranged|
+
+TOTAL:       120 Pieces
+TOTAL WEIGHT: 2,250 kg (Gross) / 2,150 kg (Net)
+VOLUME:      18.5 Cubic Meters
+
+Dimensions per carton (average): 60cm × 40cm × 30cm
+
+═══════════════════════════════════════════════════════════════════════════════
+CHARGES
+═══════════════════════════════════════════════════════════════════════════════
+
+                                        WEIGHT    PREPAID    COLLECT
+                                        CHARGE
+─────────────────────────────────────────────────────────────────────
+Freight Charges                         Q         8,500.00   ________
+─────────────────────────────────────────────────────────────────────
+Weight Valuation Charge                           ________   ________
+─────────────────────────────────────────────────────────────────────
+Other Charges:
+  • Temperature Control Service                   850.00     ________
+  • Fuel Surcharge                                425.00     ________
+  • Security Surcharge                            175.00     ________
+  • Documentation Fee                             95.00      ________
+  • Terminal Handling (THC)                       ________   250.00
+  • Delivery Fee                                  ________   150.00
+─────────────────────────────────────────────────────────────────────
+
+TOTAL PREPAID (THB):                    10,045.00
+TOTAL COLLECT (USD):                    _________    400.00
+
+═══════════════════════════════════════════════════════════════════════════════
+OTHER CHARGES (AT DESTINATION)
+═══════════════════════════════════════════════════════════════════════════════
+☑ Duties, taxes, and other charges due to carrier
+☑ Customs clearance to be arranged by consignee
+☑ USDA inspection fees payable at destination
+☑ Cold storage charges at destination airport (if applicable)
+
+═══════════════════════════════════════════════════════════════════════════════
+SHIPPER CERTIFIES
+═══════════════════════════════════════════════════════════════════════════════
+The shipper certifies that the particulars on the face hereof are correct and 
+that insofar as any part of the consignment contains dangerous goods, such 
+part is properly described by name and is in proper condition for carriage by 
+air according to applicable Dangerous Goods Regulations.
+
+Shipper's Signature:  [Signed: Somchai Pattana]
+Date & Place:         March 12, 2024, Bangkok, Thailand
+
+═══════════════════════════════════════════════════════════════════════════════
+EXECUTED ON (Date)        AT (Place)                SIGNATURE OF ISSUING CARRIER
+═══════════════════════════════════════════════════════════════════════════════
+March 12, 2024            Bangkok, Thailand         [Authorized Signature]
+                                                    
+                                                    Ms. Siriporn Wattana
+                                                    Cargo Manager
+                                                    Thai Airways Cargo
+
+                                                    [THAI CARGO COMPANY STAMP]
+
+═══════════════════════════════════════════════════════════════════════════════
+
+FLIGHT SCHEDULE:
+Departure: TG794 - March 13, 2024, 01:35 (BKK)
+Arrival:   TG794 - March 12, 2024, 19:45 (LAX) [Crosses International Date Line]
+Duration: Approximately 16 hours 10 minutes
+
+SPECIAL NOTES:
+- All fruits inspected and certified by Thai Department of Agriculture
+- FDA Prior Notice filed and confirmed
+- USDA/APHIS clearance required upon arrival
+- Immediate cold storage arrangement required at LAX
+- Consignee notified of flight details and arrival time
+- Temperature monitoring devices installed in cargo hold
+
+═══════════════════════════════════════════════════════════════════════════════
+THIS DOCUMENT IS THE ORIGINAL AIR WAYBILL (AWB NO. 160-12345678)
+FOR CARRIER'S USE ONLY - NOT NEGOTIABLE
+═══════════════════════════════════════════════════════════════════════════════
+
+Thai Cargo International Public Company Limited
+Suvarnabhumi Airport, Bangkok 10540, Thailand
+Tel: +66-2-545-3456 | Email: cargo@thaicargo.com | www.thaicargo.com

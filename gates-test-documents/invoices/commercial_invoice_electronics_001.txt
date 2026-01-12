@@ -1,0 +1,135 @@
+═══════════════════════════════════════════════════════════════════════════════
+                            COMMERCIAL INVOICE
+═══════════════════════════════════════════════════════════════════════════════
+
+Invoice Number:     CI-2024-ELEC-001
+Invoice Date:       January 15, 2024
+Purchase Order:     PO-USA-20240108
+
+-------------------------------------------------------------------------------
+SELLER (EXPORTER)
+-------------------------------------------------------------------------------
+TechParts Manufacturing (Shenzhen) Co., Ltd.
+Building 7, Electronic Industry Park
+Longhua District, Shenzhen 518109
+Guangdong Province, CHINA
+Tel: +86-755-8888-9999
+Tax ID: 91440300MA5GK8XL2P
+Contact: Ms. Li Wei, Export Manager
+
+-------------------------------------------------------------------------------
+BUYER (IMPORTER)
+-------------------------------------------------------------------------------
+American Electronics Distribution Inc.
+1234 Tech Boulevard, Suite 500
+San Jose, CA 95110
+UNITED STATES
+Tel: +1-408-555-0199
+Tax ID: 94-3456789
+Contact: Mr. John Martinez, Procurement Director
+
+-------------------------------------------------------------------------------
+CONSIGNEE (IF DIFFERENT)
+-------------------------------------------------------------------------------
+Same as Buyer
+
+-------------------------------------------------------------------------------
+NOTIFY PARTY
+-------------------------------------------------------------------------------
+Wilson & Associates Customs Brokers
+5678 Port Way
+Long Beach, CA 90802
+Tel: +1-562-555-0177
+
+-------------------------------------------------------------------------------
+SHIPPING INFORMATION
+-------------------------------------------------------------------------------
+Terms of Sale:      FOB Shenzhen, China (Incoterms 2020)
+Port of Loading:    Yantian Port, Shenzhen
+Port of Discharge:  Port of Long Beach, California, USA
+Final Destination:  San Jose, CA, USA
+Vessel/Flight:      MSC MEDITERRANEAN / Voyage 424E
+Container No:       MSCU1234567 (40' HQ)
+Seal No:           SH789456
+Gross Weight:       8,450 kg
+Net Weight:         7,890 kg
+Volume:            45.5 CBM
+Number of Packages: 285 cartons
+
+-------------------------------------------------------------------------------
+PAYMENT TERMS
+-------------------------------------------------------------------------------
+Payment Method:     Letter of Credit
+L/C Number:        LC-BOA-2024-0015
+L/C Issuing Bank:  Bank of America, N.A.
+Payment Due:       At Sight
+
+-------------------------------------------------------------------------------
+LINE ITEMS
+-------------------------------------------------------------------------------
+
+Item | Part Number      | Description                           | HS Code  | Qty    | UOM | Unit Price | Total Price
+-----|------------------|---------------------------------------|----------|--------|-----|------------|-------------
+  1  | MOBO-Z790-PRO   | Motherboard, Z790 chipset, ATX       | 8473.30  | 500    | PCS | $85.00     | $42,500.00
+     |                  | Intel LGA 1700 socket                 |          |        |     |            |
+     |                  | Origin: China                         |          |        |     |            |
+-----|------------------|---------------------------------------|----------|--------|-----|------------|-------------
+  2  | GPU-RTX4060-8GB | Graphics Card, NVIDIA RTX 4060       | 8473.30  | 200    | PCS | $299.50    | $59,900.00
+     |                  | 8GB GDDR6, PCIe 4.0                  |          |        |     |            |
+     |                  | Origin: China                         |          |        |     |            |
+-----|------------------|---------------------------------------|----------|--------|-----|------------|-------------
+  3  | PSU-750W-80PLUS | Power Supply Unit, 750W              | 8504.40  | 350    | PCS | $42.00     | $14,700.00
+     |                  | 80 Plus Gold Certified               |          |        |     |            |
+     |                  | Modular design                        |          |        |     |            |
+     |                  | Origin: China                         |          |        |     |            |
+-----|------------------|---------------------------------------|----------|--------|-----|------------|-------------
+  4  | CASE-MID-RGB    | Computer Case, Mid Tower ATX         | 8473.30  | 400    | PCS | $38.50     | $15,400.00
+     |                  | Tempered glass, RGB lighting         |          |        |     |            |
+     |                  | Origin: China                         |          |        |     |            |
+-----|------------------|---------------------------------------|----------|--------|-----|------------|-------------
+  5  | FAN-120MM-ARGB  | Cooling Fan, 120mm ARGB              | 8473.30  | 1,500  | PCS | $8.75      | $13,125.00
+     |                  | PWM control, 1500 RPM                |          |        |     |            |
+     |                  | Origin: China                         |          |        |     |            |
+-----|------------------|---------------------------------------|----------|--------|-----|------------|-------------
+  6  | CABLE-USB-C-1M  | USB-C Cable, 1 meter                 | 8544.42  | 2,000  | PCS | $1.85      | $3,700.00
+     |                  | USB 3.2 Gen 2, 10Gbps                |          |        |     |            |
+     |                  | Origin: China                         |          |        |     |            |
+-----|------------------|---------------------------------------|----------|--------|-----|------------|-------------
+
+-------------------------------------------------------------------------------
+TOTALS
+-------------------------------------------------------------------------------
+Subtotal:                                               USD $149,325.00
+Freight (FOB - included):                              USD $0.00
+Insurance (Not included):                              USD $0.00
+Other Charges:                                         USD $0.00
+
+TOTAL INVOICE VALUE:                                   USD $149,325.00
+
+Amount in Words: ONE HUNDRED FORTY-NINE THOUSAND THREE HUNDRED TWENTY-FIVE 
+                 US DOLLARS ONLY
+
+-------------------------------------------------------------------------------
+CERTIFICATIONS & DECLARATIONS
+-------------------------------------------------------------------------------
+☑ Products comply with RoHS directive
+☑ Products comply with FCC regulations  
+☑ CE marking applied where applicable
+☑ Country of Origin: People's Republic of China
+☑ We certify this invoice is true and correct
+
+No wood packing materials used (plastic and cardboard only)
+
+-------------------------------------------------------------------------------
+AUTHORIZED SIGNATURE
+-------------------------------------------------------------------------------
+
+Signature: [Signed]
+Name:      Li Wei
+Title:     Export Manager
+Date:      January 15, 2024
+Company Stamp: [TECHPARTS MANUFACTURING CO., LTD.]
+
+═══════════════════════════════════════════════════════════════════════════════
+                           END OF COMMERCIAL INVOICE
+═══════════════════════════════════════════════════════════════════════════════
